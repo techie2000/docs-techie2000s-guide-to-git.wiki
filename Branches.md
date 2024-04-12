@@ -8,15 +8,15 @@ In Git, `main` (previously `master`) is the main line of development.
 graph LR;
 
   subgraph Feature B
-    D1-->D2-->D3;
+    D1[" "]-->D2[" "]-->D3[" "];
   end
 
   subgraph Feature A
-    C1-->C2-->C3;
+    C1[" "]-->C2[" "]-->C3[" "];
   end
 
   subgraph Main
-    A-->B-->C-->D-->E-->F-->G;
+    A[" "]-->B[" "]-->C[" "]-->D[" "]-->E[" "]-->F[" "]-->G[" "];
   end
 
   C-->C1;
