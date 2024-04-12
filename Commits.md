@@ -80,7 +80,7 @@ Sometimes, you may need to rewrite history! You can undo a commit but there are 
 
 #### `git revert`
 
-  * `git revert` is the safest way to change history with Git. Instead of deleting existing commits, git revert looks at the changes introduced in a specific commit, then applies the inverse of those changes in a new commit, effectively acting as an "undo commit" command, **without sacrificing the integrity of your repository's history**.
+  * The safest way to change history with Git is via `git revert`. Instead of deleting existing commits, git revert looks at the changes introduced in a specific commit, then applies the inverse of those changes in a new commit, effectively acting as an "undo commit" command, **without sacrificing the integrity of your repository's history**.
 
 #### `git commit`
 
@@ -91,5 +91,5 @@ Sometimes, you may need to rewrite history! You can undo a commit but there are 
 
 #### `git reset`
 
-  * `git reset` is the more dangerous path to take in rewriting history but would be required if a commit included say passwords or other sensitive information and needs to be deleted.
+  * The more dangerous path to take in rewriting history, but required if a commit included say passwords or other sensitive information and needs to be deleted, is `git reset`.
     * **used incorrectly, you may lose work**. By resetting, you move the HEAD pointer and the branch pointer to another point in time - maybe making it seem like the commits in between never happened.
