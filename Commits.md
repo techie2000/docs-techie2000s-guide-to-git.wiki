@@ -1,5 +1,3 @@
-# Commits
-
 In Git, commits serve as bundles of updated code, thus they capture a moment in time snapshot of the projects codebase.
 
 Each [commit](https://github.com/git-guides/git-commit) captures changes since the last commit.
@@ -9,25 +7,54 @@ A [commit](https://docs.github.com/en/pull-requests/committing-changes-to-your-p
 To perform a commit, use the `git commit` command, and to include a a comment, use the `-m` option, for example `git commit -m "descriptive commit message"`
 
 ```mermaid
+---
+title: Commit flow
+config:
+  theme: forest
+---
 graph LR;
 
-  subgraph Feature B
+  subgraph Feature branch B
+
+    D1:::FeatureB;
+    D2:::FeatureB;
+    D3:::FeatureB;
+
     D1-->D2-->D3;
+
   end
 
-  subgraph Feature A
+  subgraph Feature branch A
+
+    C1:::FeatureA;
+    C2:::FeatureA;
+    C3:::FeatureA;
+
     C1-->C2-->C3;
+
   end
 
-  subgraph Main
+  subgraph Main branch
+
+    A:::Main;
+    B:::Main;
+    C:::Main;
+    D:::Main;
+    E:::Main;
+    F:::Main;
+    G:::Main;
+
     A-->B-->C-->D-->E-->F-->G;
+
   end
 
   C-->C1;
   C3-->F;
   D-->D1;
 
-  %%{init:{'themeCSS': '.node.A, .node.B, .node.C, .node.D, .node.E, .nodeF, .node.G { fill: green; }; .node.C1, .node.C2, .node.C3 .node.D1, .node.D2, .node.D3, { fill: yellow; }'}}%% ;
+  classDef FeatureA fill:green
+  classDef FeatureB fill:yellow
+  classDef Main     fill:cyan
 
 ```
 
