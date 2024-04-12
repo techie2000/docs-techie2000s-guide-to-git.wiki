@@ -4,7 +4,7 @@ Each [commit](https://github.com/git-guides/git-commit) captures changes since t
 
 A [commit](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/about-commits) should have a comment added outlining what changed (and the reason for it).
 
-#### `git commit`
+## `git commit`
 
 * To perform a commit, use the `git commit` command, and to include a a comment, use the `-m` option, for example `git commit -m "descriptive commit message"`
 
@@ -62,7 +62,7 @@ graph LR;
 
 Commits are referenced by their cryptographic hash such as [3A124a9a0ee1d8f1e15e833aff432fbb3b02632105](https://github.com/github/gitignore/search?q=hash%3A124a9a0ee1d8f1e15e833aff432fbb3b02632105&type=Commits).
 
-#### `git show`
+## `git show`
 
 * Detailed information on the commit can be seen via the `git show` command, e.g. `git show 3A124a9a0ee1d8f1e15e833aff432fbb3b02632105`
 
