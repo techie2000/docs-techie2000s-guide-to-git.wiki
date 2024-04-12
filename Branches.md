@@ -6,8 +6,21 @@ In Git, `main` (previously `master`) is the main line of development.
 
 ```mermaid
 graph LR;
-  A-->B-->C-->D-->E-->F-->G;
-  B-->B1-->B2-->B3-->F;
-  D-->D1-->D2-->D3;
 
-  %%{init:{'themeCSS': '.node.A, .node.B, .node.C, .node.D, .node.E, .nodeF, .node.G { fill: green; }; .node.B1, .node.B2, .node.B3 .node.D1, .node.D2, .node.D3, { fill: yellow; }'}}%%
+  subgraph Feature B
+    D1-->D2-->D3;
+  end
+
+  subgraph Feature A
+    C1-->C2-->C3;
+  end
+
+  subgraph Main
+    A-->B-->C-->D-->E-->F-->G;
+  end
+
+  C-->C1;
+  C3-->F;
+  D-->D1;
+
+  %%{init:{'themeCSS': '.node.A, .node.B, .node.C, .node.D, .node.E, .nodeF, .node.G { fill: green; }; .node.C1, .node.C2, .node.C3 .node.D1, .node.D2, .node.D3, { fill: yellow; }'}}%%
