@@ -49,8 +49,8 @@ graph LR;
   D-->D1;
 
 
-  classDef FeatureA fill:green
-  classDef FeatureB fill:yellow
-  classDef Main     fill:cyan
+  classDef FeatureA color:black,fill:#4AFF00,stroke:#00B7EB,stroke-width:1px
+  classDef FeatureB color:black,fill:#FFFF00,stroke:#00B7EB,stroke-width:1px
+  classDef Main     color:black,fill:#00FFFF,stroke:#00B7EB,stroke-width:1px
 
 ```
