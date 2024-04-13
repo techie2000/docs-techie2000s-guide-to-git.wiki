@@ -1,11 +1,17 @@
 # Headings
 
-# A first-level heading
-## A second-level heading
-### A third-level heading
-#### A fourth-level heading
+<details>
+  <summary>Heading examples</summary>
+
+  # A first-level heading
+  ## A second-level heading
+  ### A third-level heading
+  #### A fourth-level heading
+
+</details>
 
 # Styling
+
 <details>
   <summary>Styling examples</summary>
 
@@ -23,31 +29,59 @@
 
 # Quoting
 
-> This is quoted text `> This is quoted text`
-
-## Quoting code
-This is quoting a small (one line) codeblock ```` ``` code snippet goes here ```  ````
-
-The below is a multi-line codeblock - similar syntax to a small codeblock, but put the ```` ``` ```` that surrounds the codeblock on separate line either side of the codeblock itself.
-
-````
-```
-cd ~
-mkdir mydocs
-ls -l
-```
-````
-
-### Code with syntax highlighting
-
-#### java
 
 <details>
-  <summary>java example</summary>
+  <summary>Quoting</summary>
 
-  simply use ```` ```java```` on the opening line
+  > This is quoted text `> This is quoted text`
+
+</details>
+
+
+<details>
+  <summary>Quoting Code</summary>
+
+  This is quoting a small (one line) codeblock ```` ``` code snippet goes here ```  ````
+
+   The below is a multi-line codeblock - similar syntax to a small codeblock, but put the ```` ``` ```` that surrounds the codeblock on separate line either side of the codeblock itself.
+
 
   ````
+  ```
+  cd ~
+  mkdir mydocs
+  ls -l
+  ```
+  ````
+
+  ```
+  cd ~
+  mkdir mydocs
+  ls -l
+  ```
+
+</details>
+
+
+<details>
+  <summary>Code with syntax highlighting</summary>
+
+  simply use ```` ```codetype ```` on the opening line
+
+
+  ## java
+
+  <details>
+    <summary>example</summary>
+
+    ```java
+    public class HelloWorld {
+        public static void main(String[] args) {
+            System.out.println("Hello, World!");
+        }
+    }
+    ```
+
   ```java
   public class HelloWorld {
       public static void main(String[] args) {
@@ -55,35 +89,22 @@ ls -l
       }
   }
   ```
-  ````
 
-  ```java
-  public class HelloWorld {
-      public static void main(String[] args) {
-          System.out.println("Hello, World!");
-      }
-  }
-  ```
-
-</details>
+  </details>
 
 
-#### ruby
+  ## ruby
 
-<details>
-  <summary>ruby example</summary>
+  <details>
+    <summary>example</summary>
 
-  simply use ```` ```ruby ```` on the opening line
-
-  ````
-  ```ruby
-  def greet(name)
-    puts "Hello, #{name}!"
-  end
-  greet("Alice")
-  greet("Bob")| Define a greeting function and call it with different names |
-  ```
-  ````
+    ```ruby
+    def greet(name)
+      puts "Hello, #{name}!"
+    end
+    greet("Alice")
+    greet("Bob")| Define a greeting function and call it with different names |
+    ```
 
   ```ruby
   def greet(name)
@@ -93,36 +114,40 @@ ls -l
   greet("Bob")| Define a greeting function and call it with different names |
   ```
 
-</details>
+  </details>
 
 
-#### sql
+  ## sql
 
-<details>
-  <summary>sql example</summary>
+  <details>
+    <summary>example</summary>
 
-  ````
-  ```sql
-  SELECT * FROM Employees;
-  ```
-  ````
-
-  simply use ```` ```sql ```` on the opening line
+    ```sql
+    SELECT * FROM Employees;
+    ```
 
   ```sql
   SELECT * FROM Employees;
   ```
-</details>
+
+  </details>
 
 
-#### t-sql
+  ## t-sql
 
-<details>
-  <summary>t-sql example</summary>
+  <details>
+    <summary>example</summary>
 
-  simply use ```` ```tsql ```` on the opening line
+    ```tsql
+    CREATE PROCEDURE CalculateAvgSalary
+    AS
+    BEGIN
+      SELECT Department, AVG(Salary) AS AvgSalary
+      FROM Employees
+      GROUP BY Department;
+    END;
+    ```
 
-  ````
   ```tsql
   CREATE PROCEDURE CalculateAvgSalary
   AS
@@ -132,16 +157,7 @@ ls -l
     GROUP BY Department;
   END;
   ```
-  ````
 
-  ```tsql
-  CREATE PROCEDURE CalculateAvgSalary
-  AS
-  BEGIN
-    SELECT Department, AVG(Salary) AS AvgSalary
-    FROM Employees
-    GROUP BY Department;
-  END;
-  ```
+  </details>
 
 </details>
