@@ -10,7 +10,7 @@
 
 </details>
 
-# Styling
+# Styling text
 
 <details>
   <summary>Styling examples</summary>
@@ -41,7 +41,7 @@
 <details>
   <summary>Quoting Code</summary>
 
-  This is quoting a small (one line) codeblock ```` ``` code snippet goes here ```  ````
+  This is quoting a small (one line) codeblock ```` `code snippet goes here`  ````
 
    The below is a multi-line codeblock - similar syntax to a small codeblock, but put the ```` ``` ```` that surrounds the codeblock on separate line either side of the codeblock itself.
 
@@ -159,5 +159,33 @@
   ```
 
   </details>
+
+</details>
+
+
+# Tables
+
+<details>
+  <summary>Table examples</summary>
+
+  | Left-aligned | Center-aligned | Right-aligned |
+  | :---         |     :---:      |          ---: |
+  | content 1    | content 3      | content 5     |
+  | content 2    | content 4      | content 6     |
+  | content A    | content B      | content C     |
+  | **bold**     | `**bold**`     | styling       |
+  | _italic_     | `_italic_`     | styling       |
+  | `code`       | `` `code` ``   | styling       |
+
+</details>
+
+# To Do lists
+
+<details>
+  <summary>To Do examples</summary>
+
+  - [x] #739 `- [x] #739`
+  - [ ] https://github.com/techie2000/docs-techie2000s-guide-to-git/issues/1 `- [ ] https://github.com/techie2000/docs-techie2000s-guide-to-git/issues/1`
+  - [ ] You can use emoji's too :tada: `- [ ] You can use emoji's too :tada:`
 
 </details>
