@@ -168,14 +168,14 @@
 <details>
   <summary>Table examples</summary>
 
-  | Left-aligned | Center-aligned | Right-aligned |
-  | :---         |     :---:      |          ---: |
-  | content 1    | content 3      | content 5     |
-  | content 2    | content 4      | content 6     |
-  | content A    | content B      | content C     |
-  | **bold**     | `**bold**`     | styling       |
-  | _italic_     | `_italic_`     | styling       |
-  | `code`       | `` `code` ``   | styling       |
+  | Left-aligned                           |              Center-aligned              |                          Right-aligned |
+  | :---                                   |                   :---:                  |                                   ---: |
+  | put `:---` in the 2nd row of the table | put `:---: ` in the 2nd row of the table | put `---:` in the 2nd row of the table |
+  | content 2                              | content 4                                | content 6                              |
+  | content A                              | content B                                | content C                              |
+  | **bold**                               | `**bold**`                               | styling                                |
+  | _italic_                               | `_italic_`                               | styling                                |
+  | `code`                                 | `` `code` ``                             | styling                                |
 
 </details>
 
