@@ -21,11 +21,11 @@
 
 </details>
 
-## Quoting
+# Quoting
 
 > This is quoted text `> This is quoted text`
 
-# Quoting code
+## Quoting code
 This is quoting a small (one line) codeblock ```` ``` code snippet goes here ```  ````
 
 The below is a multi-line codeblock - similar syntax to a small codeblock, but put the ```` ``` ```` that surrounds the codeblock on separate line either side of the codeblock itself.
@@ -38,9 +38,9 @@ ls -l
 ```
 ````
 
-## Code with syntax highlighting
+### Code with syntax highlighting
 
-### java
+#### java
 
 <details>
   <summary>java example</summary>
@@ -68,7 +68,7 @@ ls -l
 </details>
 
 
-### ruby
+#### ruby
 
 <details>
   <summary>ruby example</summary>
@@ -96,7 +96,7 @@ ls -l
 </details>
 
 
-### sql
+#### sql
 
 <details>
   <summary>sql example</summary>
@@ -115,7 +115,7 @@ ls -l
 </details>
 
 
-### t-sql
+#### t-sql
 
 <details>
   <summary>t-sql example</summary>
